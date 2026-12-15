@@ -254,7 +254,6 @@ article { grid-template-columns: 18% 1fr; gap: 12px; }
 }
 
 .target { margin: 0; color: navy; font-size: 17px; font-weight: bold; }
-.target span { white-space: nowrap; }
 .degree { margin: 18px 0 6px; color: #222; }
 .project-name { font-size: 1.28em; font-weight: bold; }
 #project > p { margin-bottom: 13px; }
