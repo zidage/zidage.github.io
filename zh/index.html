@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yurun Zi | 软件工程师 · Open To Work</title>
+  <meta name="description" content="Yurun Zi · 毕业于威斯康星大学麦迪逊分校计算机科学专业 · 开源 RAW 编辑器与图库 Alcedo Studio 的创建者。">
+  <link rel="alternate" hreflang="en" href="https://zidage.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://zidage.github.io/zh/">
+  <link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+  <main class="window">
+    <div class="title-bar">
+      <span class="title">Yurun Zi - 个人主页</span>
+      <span class="controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+    </div>
+    <nav>
+      <a href="#project">项目</a>
+      <a href="#contact">联系方式</a>
+      <a class="language" href="../" lang="en">English</a>
+    </nav>
+    <div class="box">
+      <header class="intro">
+        <div class="name">
+          <h1>Yurun Zi</h1>
+          <strong>软件工程师</strong>
+        </div>
+        <div class="monitor">
+          <div class="bezel">
+            <img class="screen" src="../avatar.jpg" alt="Yurun Zi" width="176" height="132">
+          </div>
+          <div class="neck"></div>
+          <div class="base"></div>
+        </div>
+        <a class="work" lang="en" href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Open To Work</a>
+        <p class="degree">毕业于威斯康星大学麦迪逊分校计算机科学专业</p>
+      </header>
+      <p class="bio">我和 AI 编程助手一起开发原生应用。我发起并主导了 Alcedo Studio 的开发，自己写 GPU 着色器、设计编辑界面、发布版本，也和摄影师聊下一步该做什么。</p>
+      <div id="contact">
+        <a href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
+        <a href="https://github.com/zidage">GitHub</a>
+        <a href="https://www.linkedin.com/in/yurun-zi">LinkedIn</a>
+      </div>
+      <section id="project">
+        <h2>Alcedo Studio</h2>
+        <p>用 C++20 和 Qt/QML 开发的免费开源 RAW 编辑器与图库。</p>
+        <p>我在小红书分享开发进展，已有 <strong>1,140 位粉丝</strong>，还运营着一个 <strong>450 人的用户群</strong>。</p>
+        <div class="links">
+          <a href="https://aoraw.org/zh-cn/">项目官网</a>
+          <a href="https://github.com/zidage/AlcedoStudio">源代码</a>
+          <a href="https://github.com/zidage/AlcedoStudio/releases">版本发布</a>
+        </div>
+        <a class="preview" href="../editor.jpg"><img src="../editor.jpg" alt="Alcedo Studio 中的草原照片、示波器与影调调节面板"></a>
+        <h3>统一 GPU 后端</h3>
+        <p>我把原来分别基于 CUDA、OpenCL 和 Metal 的 32 位浮点渲染管线统一到 Vulkan。Windows、Apple Silicon Mac（通过 MoltenVK）和实验版 Linux 现在共用一套着色器。节点图会缓存中间结果，调色时无需重新解码 RAW。</p>
+        <h3>RAW 与色彩</h3>
+        <p>我扩展了 <a href="https://github.com/zidage/LibRaw">LibRaw</a>，让它能解码尼康 HE/HE* 文件。编辑器支持 LMMSE 去马赛克、光谱胶片模拟和多示波器联动取色。在 RTX 3080 笔记本显卡上处理一张 4500 万像素照片时，显示变换这一步从 OpenDRT 的 13.74 毫秒缩短到 ALDRT 的 <strong>5.15 毫秒</strong>。</p>
+        <h3>本地 AI</h3>
+        <p>神经网络一次完成 Bayer RAW 降噪和去马赛克。你可以一键选中主体或天空，再按色相或亮度细化蒙版。多语言 CLIP 让你能用自然语言搜索本地 DuckDB 图库。</p>
+        <h3>与 AI 智能体协作</h3>
+        <p>我开发了 <a href="https://github.com/zidage/alcedo-skills">alcedo-skills</a>，让 Codex 和 Claude Code 通过 <code>alcedo-cli</code> 渲染预览、查看效果并继续调整。它们可以在后台批量处理整个文件夹，也可以直接在你打开的编辑器里工作。分支式编辑历史让你能保留同一张照片的多个版本。</p>
+      </section>
+    </div>
+    <footer class="status-bar">
+      <span>更新于 2026 年 12 月</span>
+      <span>© 2026 Yurun Zi</span>
+    </footer>
+  </main>
+</body>
+</html>

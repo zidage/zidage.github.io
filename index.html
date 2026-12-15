@@ -3,103 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yurun Zi's Home Page</title>
-  <meta name="description" content="Yurun Zi — Computer Science undergraduate at the University of Wisconsin–Madison.">
-  <link rel="stylesheet" href="style.css?v=4">
+  <title>Yurun Zi | Software Engineer · Open To Work</title>
+  <meta name="description" content="Yurun Zi · Computer Science graduate, University of Wisconsin–Madison · Creator of Alcedo Studio, an open-source RAW editor and photo library.">
+  <link rel="alternate" hreflang="en" href="https://zidage.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://zidage.github.io/zh/">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
-  <div class="window">
+  <main class="window">
     <div class="title-bar">
       <span class="title">Yurun Zi - Home Page</span>
-      <span class="controls"><span>_</span><span>&#9633;</span><span>&times;</span></span>
+      <span class="controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
     </div>
+    <nav>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
+      <a class="language" href="./zh/" lang="zh-CN">简体中文</a>
+    </nav>
     <div class="box">
       <header class="intro">
-        <div>
+        <div class="name">
           <h1>Yurun Zi</h1>
-          <p class="tagline">Computer Science undergraduate<br>University of Wisconsin&ndash;Madison</p>
+          <strong>Software Engineer</strong>
         </div>
         <div class="monitor">
           <div class="bezel">
-            <img class="screen" src="https://avatars.githubusercontent.com/zidage?s=320" alt="Yurun Zi" width="176" height="132">
+            <img class="screen" src="./avatar.jpg" alt="Yurun Zi" width="176" height="132">
           </div>
           <div class="neck"></div>
           <div class="base"></div>
         </div>
+        <a class="work" lang="en" href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Open To Work</a>
+        <p class="degree">Computer Science graduate, University of Wisconsin–Madison</p>
       </header>
-
-      <h2>About Me</h2>
-      <p>I'm a Computer Science undergraduate at the University of Wisconsin&ndash;Madison.</p>
-      <ul>
-        <li>I enjoy building native software.</li>
-        <li>I'm exploring the boundary of interaction between AI and people.</li>
-        <li>I like using software to solve practical problems.</li>
-      </ul>
-
-      <h2>Contact</h2>
-      <p>
-        <b>GitHub:</b><br>
-        <a href="https://github.com/zidage">github.com/zidage</a>
-      </p>
-      <p>
-        <b>LinkedIn:</b><br>
-        <a href="https://www.linkedin.com/in/yurun-zi">linkedin.com/in/yurun-zi</a>
-      </p>
-      <p>
-        <b>E-mail:</b><br>
-        <!-- Every character is an HTML entity so plain-text scrapers don't match an address. -->
-        <span class="email">&#122;&#105;&#100;&#97;&#103;&#101;&#50;<span>&#64;</span>&#103;&#109;&#97;&#105;&#108;<span>&#46;</span>&#99;&#111;&#109;</span>
-      </p>
-
-      <h2>Projects</h2>
-      <h3><a href="https://github.com/zidage/AlcedoStudio">Alcedo Studio</a></h3>
-      <p>
-        A free and open-source photo editor and library for Windows (CUDA / OpenCL)
-        and Apple Silicon Macs (Metal), written in C++20 with Qt/QML.
-        <br>
-        [ <a href="https://github.com/zidage/AlcedoStudio">Source on GitHub</a> ]
-        [ <a href="https://aoraw.org/">Project Website</a> ]
-      </p>
-      <ul>
-        <li>
-          <b>RAW support</b> &mdash;
-          decodes RAW files from Canon, Nikon, Sony, Fujifilm, Panasonic, OM System, Leica,
-          Hasselblad, Phase One, Pentax and Sigma, as well as DNGs from phones and drones.
-          Implemented a <a href="https://github.com/zidage/LibRaw">LibRaw fork</a> that adds
-          support for Nikon HE/HE* NEFs and speeds up lossless JPEG decoding.
-        </li>
-        <li>
-          <b>Scene-referred color pipeline</b> &mdash;
-          32-bit floating-point scene-linear processing with ACES 2.0 and OpenDRT output
-          transforms, node-based color grading with masks, film LUTs and custom 3D LUTs.
-        </li>
-        <li>
-          <b>DAG-based GPU pipeline</b> &mdash;
-          edits evaluated as a cached directed acyclic graph on CUDA, OpenCL and Metal;
-          only downstream nodes recompute, and zoomed views render just the visible region.
-        </li>
-        <li>
-          <b>Local asset management</b> &mdash;
-          an embedded DuckDB catalog for fast filtering, plus on-device multilingual CLIP
-          tagging for natural-language search without the cloud.
-        </li>
-        <li>
-          <b>Branching version history</b> &mdash;
-          a Git-like version tree for every photo: branch from any step and copy looks
-          across images.
-        </li>
-        <li>
-          <b>CLI &amp; agent collaboration</b> &mdash;
-          every UI action maps to <code>alcedo-cli</code>; with
-          <a href="https://github.com/zidage/alcedo-skills">alcedo-skills</a>, agents like
-          Claude Code or Codex can batch-process photos or work in the live window.
-        </li>
-      </ul>
+      <p class="bio">I use AI coding agents to build native software. I started Alcedo Studio and lead its development. I write GPU shaders, design the editor, ship releases and talk to photographers about what to build next.</p>
+      <div id="contact">
+        <a href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
+        <a href="https://github.com/zidage">GitHub</a>
+        <a href="https://www.linkedin.com/in/yurun-zi">LinkedIn</a>
+      </div>
+      <section id="project">
+        <h2>Alcedo Studio</h2>
+        <p>A free, open-source RAW editor and photo library built with C++20 and Qt/QML.</p>
+        <p>I share development updates with <strong>1,140 followers</strong> on Xiaohongshu and run a <strong>450-member user group</strong>.</p>
+        <div class="links">
+          <a href="https://aoraw.org/">Project website</a>
+          <a href="https://github.com/zidage/AlcedoStudio">Source code</a>
+          <a href="https://github.com/zidage/AlcedoStudio/releases">Releases</a>
+        </div>
+        <a class="preview" href="./editor.jpg"><img src="./editor.jpg" alt="Alcedo Studio editing a grassland photo with scopes and tone controls"></a>
+        <h3>One GPU backend</h3>
+        <p>I moved the 32-bit floating-point rendering pipeline from CUDA, OpenCL and Metal to Vulkan. Windows, Apple Silicon Macs (via MoltenVK) and experimental Linux builds now share the same shaders. A cached node graph lets you change a grade without decoding the RAW file again.</p>
+        <h3>RAW and color</h3>
+        <p>I extended <a href="https://github.com/zidage/LibRaw">LibRaw</a> to decode Nikon HE/HE* files. The editor supports LMMSE demosaicing, spectral film simulation and a color probe linked to multiple scopes. On a 45 MP frame, the new ALDRT display transform took <strong>5.15 ms</strong> versus 13.74 ms for OpenDRT on an RTX 3080 Laptop GPU.</p>
+        <h3>On-device AI</h3>
+        <p>A neural network denoises and demosaics Bayer RAW files in one pass. You can select a subject or sky with one click, then refine the mask by hue or brightness. Multilingual CLIP makes the local DuckDB catalog searchable in natural language.</p>
+        <h3>Editing with agents</h3>
+        <p>I built <a href="https://github.com/zidage/alcedo-skills">alcedo-skills</a> so Codex and Claude Code can use <code>alcedo-cli</code> to render a preview, inspect it and adjust the photo. They can process a folder in the background or work in your open editor. Branching edit history lets you keep several versions of a photo.</p>
+      </section>
     </div>
-    <div class="status-bar">
-      <span>Last updated: October 2026</span>
-      <span>&copy; 2026 Yurun Zi</span>
-    </div>
-  </div>
+    <footer class="status-bar">
+      <span>Updated December 2026</span>
+      <span>© 2026 Yurun Zi</span>
+    </footer>
+  </main>
 </body>
 </html>
