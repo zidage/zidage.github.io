@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yurun Zi | Software Engineer · Open To Work</title>
-  <meta name="description" content="Yurun Zi · Computer Science graduate, University of Wisconsin–Madison · Creator of Alcedo Studio, an open-source RAW editor and photo library.">
+  <title>Yurun Zi · Open To Work</title>
+  <meta name="description" content="Yurun Zi · Computer Science graduate, University of Wisconsin–Madison · Creator of AltRaw, an open-source RAW editor and photo library.">
   <link rel="alternate" hreflang="en" href="https://zidage.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://zidage.github.io/zh/">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=10">
 </head>
 <body>
   <main class="window">
@@ -16,15 +16,16 @@
       <span class="controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
     </div>
     <nav>
-      <a href="#project">Project</a>
+      <a href="#project">Work</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#labs">Research</a>
       <a href="#contact">Contact</a>
-      <a class="language" href="./zh/" lang="zh-CN">简体中文</a>
+      <a class="language" href="./zh/index.html" lang="zh-CN">简体中文</a>
     </nav>
     <div class="box">
       <header class="intro">
         <div class="name">
           <h1>Yurun Zi</h1>
-          <strong>Software Engineer</strong>
         </div>
         <div class="monitor">
           <div class="bezel">
@@ -34,33 +35,78 @@
           <div class="base"></div>
         </div>
         <a class="work" lang="en" href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Open To Work</a>
-        <p class="degree">Computer Science graduate, University of Wisconsin–Madison</p>
+        <p class="target">Seeking a job where I can build <span>365/24/7</span></p>
       </header>
-      <p class="bio">I use AI coding agents to build native software. I started Alcedo Studio and lead its development. I write GPU shaders, design the editor, ship releases and talk to photographers about what to build next.</p>
+      <p class="degree">I’m a freelancer and a recent computer science graduate of the University of Wisconsin–Madison. I want to build and ship software with the same dedication I bring to AltRaw.</p>
       <div id="contact">
         <a href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
         <a href="https://github.com/zidage">GitHub</a>
         <a href="https://www.linkedin.com/in/yurun-zi">LinkedIn</a>
       </div>
+
       <section id="project">
-        <h2>Alcedo Studio</h2>
-        <p>A free, open-source RAW editor and photo library built with C++20 and Qt/QML.</p>
-        <p>I share development updates with <strong>1,140 followers</strong> on Xiaohongshu and run a <strong>450-member user group</strong>.</p>
+        <h2>Selected Work</h2>
+        <p><a class="project-name" href="https://aoraw.org/">AltRaw</a> (F.K.A. Alcedo Studio) is an open-source RAW photo editor and digital asset manager. I created AltRaw and lead development of its C++20 engine and Qt/QML interface. It runs on Windows, Apple Silicon Macs and Linux (experimental).</p>
+        <p>I wanted photographers to see how an image is processed without having to learn the entire pipeline first. I drew on the node-based approach of film color grading and the direct, contextual controls of Figma and Canva.</p>
+        <p>The layout follows the image from RAW decoding to display output. Exposure and white balance are ready to adjust as soon as a photo opens. Those familiar sliders belong to a working node graph. In the same view, photographers can add grading nodes, assign masks and choose the display transform.</p>
+        <p>Photographers can import photos or mount existing folders and keep organizing files on disk. Photos from either source can be rated, filtered and grouped into the same collections. One search panel supports fuzzy matching on filenames and EXIF metadata as well as on-device search using natural-language descriptions in multiple languages.</p>
+        <p class="community"><strong>Community</strong> · <a href="https://github.com/zidage/AlcedoStudio/stargazers">336 GitHub stars</a> · 1,140 Xiaohongshu followers · 450 user group members</p>
         <div class="links">
-          <a href="https://aoraw.org/">Project website</a>
           <a href="https://github.com/zidage/AlcedoStudio">Source code</a>
           <a href="https://github.com/zidage/AlcedoStudio/releases">Releases</a>
+          <details>
+            <summary>Editor screenshot</summary>
+            <a class="preview" href="./editor.jpg"><img src="./editor.jpg" width="2560" height="1384" alt="AltRaw with image scopes and tone controls. "></a>
+          </details>
         </div>
-        <a class="preview" href="./editor.jpg"><img src="./editor.jpg" alt="Alcedo Studio editing a grassland photo with scopes and tone controls"></a>
-        <h3>One GPU backend</h3>
-        <p>I moved the 32-bit floating-point rendering pipeline from CUDA, OpenCL and Metal to Vulkan. Windows, Apple Silicon Macs (via MoltenVK) and experimental Linux builds now share the same shaders. A cached node graph lets you change a grade without decoding the RAW file again.</p>
-        <h3>RAW and color</h3>
-        <p>I extended <a href="https://github.com/zidage/LibRaw">LibRaw</a> to decode Nikon HE/HE* files. The editor supports LMMSE demosaicing, spectral film simulation and a color probe linked to multiple scopes. On a 45 MP frame, the new ALDRT display transform took <strong>5.15 ms</strong> versus 13.74 ms for OpenDRT on an RTX 3080 Laptop GPU.</p>
-        <h3>On-device AI</h3>
-        <p>A neural network denoises and demosaics Bayer RAW files in one pass. You can select a subject or sky with one click, then refine the mask by hue or brightness. Multilingual CLIP makes the local DuckDB catalog searchable in natural language.</p>
-        <h3>Editing with agents</h3>
-        <p>I built <a href="https://github.com/zidage/alcedo-skills">alcedo-skills</a> so Codex and Claude Code can use <code>alcedo-cli</code> to render a preview, inspect it and adjust the photo. They can process a folder in the background or work in your open editor. Branching edit history lets you keep several versions of a photo.</p>
+        <section id="engineering">
+          <h3>Engineering</h3>
+          <p class="highlight"><a href="engineering.html#rendering">GPU rendering</a> AltRaw compiles the editor’s nodes into a Vulkan compute graph. Adaptive LOD rendering lowers preview resolution during a drag and renders fine detail only in the visible region.</p>
+          <p class="highlight"><a href="engineering.html#mounts">Virtual file system</a> I decoupled photo IDs from file paths. Moving or renaming a file on disk within a read-only mount preserves its edits, rating and collection memberships.</p>
+          <p class="highlight"><a href="engineering.html#catalog">Catalog performance</a> AltRaw manages libraries of <strong>100,000+ photos</strong>. I optimized search and filtering at that scale and reduced memory use by paging through results and loading file entries on demand.</p>
+          <p class="highlight"><a href="engineering.html#history">Version control</a> I adapted Git’s branching model to photo editing. Multiple versions share one RAW file and a common history up to the point where their edits diverge.</p>
+          <p class="highlight"><a href="engineering.html#agents">Agent integration</a> Editing operations in the UI map 1:1 to <code>alcedo-cli</code> commands. The editor records which changes an agent made and lets the photographer undo them.</p>
+          <a class="read-notes" href="engineering.html">Engineering notes, source code and tests →</a>
+        </section>
       </section>
+      <section id="labs">
+        <h2>Applied Research</h2>
+        <p>Four independent research projects contributed models and algorithms to AltRaw.</p>
+        <article>
+          <h3><a href="https://github.com/zidage/alcedo-denoise-lab">Denoise Lab</a></h3>
+          <div>
+            <h4>High-ISO RAW denoising</h4>
+            <p>I fine-tuned UtNet2 on RawNIND patches for joint noise reduction and Bayer demosaicing. Compared with the original weights, it preserved finer detail and reduced purple casts in a five-photo high-ISO test. Processing a 45 MP image takes about <strong>0.5 seconds</strong> on an RTX 3080 or Apple M4.</p>
+            <div class="references"><a href="https://github.com/zidage/alcedo-denoise-lab/blob/main/docs/findings/quality.md#L92-L102">Image quality tests</a></div>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/zidage/alcedo-ai-mask-lab">AI Mask Lab</a></h3>
+          <div>
+            <h4>On-device image segmentation</h4>
+            <p>I combined S3OD subject segmentation with custom models for selecting individual people and the sky. Both models share the SAM 2.1 image encoder. On 938 MaSS13K images, the dedicated sky model improved boundary F1 from <strong>0.272 to 0.896</strong> over the point-prompt baseline.</p>
+            <div class="references"><a href="https://github.com/zidage/alcedo-ai-mask-lab/blob/main/docs/exploration/sky_head_mass13k.md#L90-L104">Segmentation results</a></div>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/zidage/alcedo-film-lab">Film Lab</a></h3>
+          <div>
+            <h4>Spectral film simulation</h4>
+            <p>Film Lab models exposure, dye formation, optical printing and <strong>film scanning</strong>. A virtual scanner models the light source, transmission through the negative and the spectral response of each sensor channel. Staged lookup tables cut print table updates from 5.7 seconds to <strong>16 ms</strong> in the CPU prototype. AltRaw runs the simulation on Vulkan.</p>
+            <div class="references"><a href="https://github.com/zidage/alcedo-film-lab/blob/main/docs/exploration/p14_negative_scan.md">Scanner model</a> · <a href="https://github.com/zidage/alcedo-film-lab/blob/main/docs/exploration/p7_spectral_acceleration.md">Performance tests</a></div>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/zidage/alcedo_display_transform">ALDRT</a></h3>
+          <div>
+            <h4>Display rendering for SDR and HDR</h4>
+            <p>I preferred OpenDRT’s tonal and color transitions to those of AgX and ACES 2.0. I started ALDRT to achieve similar smoothness while keeping OpenDRT’s GPLv3 code out of AltRaw’s Apache 2.0 distribution.</p>
+            <p>Now AltRaw’s default display transform, ALDRT maps scene brightness and color to the range each display can reproduce. It uses a common family of tone curves for SDR and HDR, together with perceptual color modeling and smooth gamut compression.</p>
+            <div class="references"><a href="https://github.com/zidage/alcedo_display_transform/blob/main/docs/design.md">Transform design</a> · <a href="https://github.com/zidage/alcedo_display_transform#results">Rendering tests</a></div>
+          </div>
+        </article>
+      </section>
+      <a href="#contact">Back to contact information ↑</a>
     </div>
     <footer class="status-bar">
       <span>Updated December 2026</span>
