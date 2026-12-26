@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yurun Zi · Open To Work</title>
-  <meta name="description" content="Yurun Zi · 毕业于威斯康星大学麦迪逊分校计算机科学专业 · 开源 RAW 编辑器与图库 AltRaw 的创建者。">
+  <title>Yurun Zi | Open To Work</title>
+  <meta name="description" content="Yurun Zi，威斯康星大学麦迪逊分校计算机科学专业毕业生，开源 RAW 修图软件 AltRaw 的发起者。">
   <link rel="alternate" hreflang="en" href="https://zidage.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://zidage.github.io/zh/">
-  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../style.css?v=14">
 </head>
 <body>
   <main class="window">
@@ -17,7 +17,6 @@
     </div>
     <nav>
       <a href="#project">作品</a>
-      <a href="#engineering">工程</a>
       <a href="#labs">研究</a>
       <a href="#contact">联系方式</a>
       <a class="language" href="../index.html" lang="en">English</a>
@@ -26,18 +25,17 @@
       <header class="intro">
         <div class="name">
           <h1>Yurun Zi</h1>
+          <a class="work" lang="en" href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Open To Work</a>
         </div>
-        <div class="monitor">
-          <div class="bezel">
-            <img class="screen" src="../avatar.jpg" alt="Yurun Zi" width="176" height="132">
-          </div>
-          <div class="neck"></div>
-          <div class="base"></div>
-        </div>
-        <a class="work" lang="en" href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Open To Work</a>
-        <p class="target">想找一份能让我专心做软件的工作</p>
+        <figure class="portrait">
+          <figcaption>avatar.gif</figcaption>
+          <img src="../avatar.gif" alt="Yurun Zi" width="96" height="108">
+          <span aria-hidden="true"></span>
+        </figure>
       </header>
-      <p class="degree">我刚从威斯康星大学麦迪逊分校毕业，主修计算机科学，目前从事自由职业。我希望能像做 AltRaw 一样，全心投入一款软件的开发，持续把新版本交到用户手里。</p>
+      <p class="degree">我刚从威斯康星大学麦迪逊分校（UW-Madison）毕业，计算机科学专业，待业中。</p>
+      <p class="degree">我喜欢从零开始做软件。过去 20 个月里，我借助 AI，把自己作为摄影爱好者的一个想法，做成了一款拥有数百人用户社区的开源 RAW 照片编辑器。从图像算法研究、产品设计、开发和发布，到推广、听取用户反馈和持续迭代，我都参与其中。</p>
+      <p class="degree">我希望找到一份能让我继续这样工作的<strong>全栈工程师</strong>职位。</p>
       <div id="contact">
         <a href="mailto:&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#122;&#105;&#100;&#97;&#103;&#101;&#50;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
         <a href="https://github.com/zidage">GitHub</a>
@@ -46,64 +44,43 @@
 
       <section id="project">
         <h2>代表作品</h2>
-        <p><a class="project-name" href="https://aoraw.org/zh-cn/">AltRaw</a>（原名 Alcedo Studio）是一款免费开源的 RAW 修图与照片管理软件，支持 Windows、Apple Silicon Mac 和 Linux（实验版）。我发起了这个项目，主导开发了 C++20 图像引擎和 Qt/QML 桌面界面。</p>
-        <p>编辑器采用 GPU 加速，支持节点式调色和光谱胶片模拟。摄影师可以从任意一步创建新版本，比较不同的调色效果，再把喜欢的风格应用到整组照片。</p>
-        <p>AltRaw 可管理超过 10 万张照片。摄影师只需描述画面，就能用本地 AI 搜索图库。批量修图和导出可以交给脚本或 AI 智能体完成，智能体的修改可以在编辑器里查看和撤销。</p>
-        <p class="community"><strong>社区</strong> · <a href="https://github.com/zidage/AltRaw/stargazers">GitHub 336 星</a> · 小红书 1,140 位粉丝 · 用户群 450 人</p>
+        <p><a class="project-name" href="https://github.com/zidage/AltRaw">AltRaw</a>（原名 Alcedo Studio）是一款免费开源的 RAW 修图与照片管理软件，支持桌面全平台。我是项目的发起者和主要维护者，主导开发了 C++/Vulkan 图像引擎和 Qt/QML 桌面界面。编辑器采用全链路 GPU 加速，支持节点式调色。采用了类似 Git 的版本管理策略，摄影师可以从任意一步创建新版本，比较不同的调色效果。AltRaw 具有管理数十万张照片的能力，并且支持调用本地 AI 来管理图库。具备完善的CLI能力， AI Agent 可以通过脚本或直接操作替用户完成各类工作。</p>
+        <p class="community"><strong>社区</strong>：<a href="https://github.com/zidage/AltRaw/stargazers">GitHub 300+ 星</a>；小红书 1000+ 粉丝；用户群 400+ 人</p>
         <div class="links">
-          <a href="https://github.com/zidage/AltRaw">源代码</a>
+          <a href="https://github.com/zidage/AltRaw">GitHub</a>
+          <a href="https://aoraw.org/zh-cn/">官方网站</a>
           <a href="https://github.com/zidage/AltRaw/releases">版本发布</a>
           <details>
             <summary>编辑器截图</summary>
             <a class="preview" href="../editor.jpg"><img src="../editor.jpg" width="2560" height="1384" alt="AltRaw 编辑界面、示波器和影调控制。"></a>
           </details>
         </div>
-        <section id="engineering">
-          <h3>工程实现</h3>
-          <p class="highlight"><a href="engineering.html#rendering">GPU 渲染</a> 编辑器的节点图直接编译为 Vulkan 计算图。自适应 LOD 渲染在交互过程中降低预览分辨率，放大照片时只为可见区域补充细节。</p>
-          <p class="highlight"><a href="engineering.html#mounts">虚拟文件系统</a> 照片 ID 独立于文件路径。在只读挂载目录内移动或改名，编辑历史、评分和相册归属不变。</p>
-          <p class="highlight"><a href="engineering.html#catalog">图库性能</a> AltRaw 可在同一图库中管理 <strong>10 万张以上</strong>的照片。我针对大图库优化了搜索和筛选速度，并通过分页查询和按需加载文件条目降低内存占用。</p>
-          <p class="highlight"><a href="engineering.html#history">版本控制</a> 我用 Git 的分支模型管理照片调整。各分支共享 RAW 原片和分支前的历史，之后独立编辑。</p>
-          <p class="highlight"><a href="engineering.html#agents">智能体集成</a> 界面操作与 <code>alcedo-cli</code> 编辑命令一一对应。智能体的修改会标明来源，可在界面中撤销。</p>
-          <a class="read-notes" href="engineering.html">工程笔记、源码与测试 →</a>
-        </section>
       </section>
       <section id="labs">
-        <h2>应用研究</h2>
-        <p>以下四个独立研究项目的成果均已集成到 AltRaw。</p>
-        <article>
-          <h3><a href="https://github.com/zidage/alcedo-denoise-lab">Denoise Lab</a></h3>
-          <div>
-            <h4>高感光度 RAW 降噪</h4>
-            <p>我从 RawNIND 随机采样图像块，微调 UtNet2，在一次推理中完成 Bayer RAW 降噪与去马赛克。与原始权重相比，微调模型在五张高感光度实拍样片上保留了更多细节，暗部紫偏减轻。在 RTX 3080 或 Apple M4 上处理 4500 万像素图像约需 <strong>0.5 秒</strong>。</p>
-            <div class="references"><a href="https://github.com/zidage/alcedo-denoise-lab/blob/main/docs/findings/quality.md#L92-L102">画质测试</a></div>
-          </div>
-        </article>
-        <article>
-          <h3><a href="https://github.com/zidage/alcedo-ai-mask-lab">AI Mask Lab</a></h3>
-          <div>
-            <h4>本地图像分割</h4>
-            <p>我将 S3OD 主体分割与自己训练的人物、天空模型结合起来，支持在合影中独立选取每个人。两个模型共用 SAM 2.1 图像编码器。在 MaSS13K 的 938 张含天空测试图上，天空蒙版边界 F1 从点提示方案的 <strong>0.272 提升至 0.896</strong>。</p>
-            <div class="references"><a href="https://github.com/zidage/alcedo-ai-mask-lab/blob/main/docs/exploration/sky_head_mass13k.md#L90-L104">分割评估</a></div>
-          </div>
-        </article>
-        <article>
-          <h3><a href="https://github.com/zidage/alcedo-film-lab">Film Lab</a></h3>
-          <div>
-            <h4>光谱胶片模拟</h4>
-            <p>Film Lab 模拟胶片曝光、染料形成、光学印放和<strong>底片扫描</strong>。虚拟扫描仪根据光源、底片透射光谱和三个感光通道的光谱响应生成扫描结果。分阶段构建查找表后，CPU 原型更新印放查找表的耗时从 5.7 秒降至 <strong>16 毫秒</strong>。AltRaw 中的胶片模拟在 Vulkan 上运行。</p>
-            <div class="references"><a href="https://github.com/zidage/alcedo-film-lab/blob/main/docs/exploration/p14_negative_scan.md">扫描仪模型</a> · <a href="https://github.com/zidage/alcedo-film-lab/blob/main/docs/exploration/p7_spectral_acceleration.md">性能测试</a></div>
-          </div>
-        </article>
-        <article>
-          <h3><a href="https://github.com/zidage/alcedo_display_transform">ALDRT</a></h3>
-          <div>
-            <h4>面向 SDR 与 HDR 的显示渲染变换</h4>
-            <p>在对比 AgX、ACES 2.0 和 OpenDRT 时，我更喜欢 OpenDRT 平滑的明暗与色彩过渡。为了在以 Apache 2.0 发布的 AltRaw 中保留这种成像特性，同时避免引入 OpenDRT 的 GPLv3 代码，我发起了 ALDRT 项目。</p>
-            <p>ALDRT 现为 AltRaw 的默认显示变换，将场景的明暗与色彩映射到目标显示设备能够呈现的范围。SDR 和 HDR 共用一套色调曲线模型，结合感知色彩建模与平滑的色域压缩，控制反差、饱和度和色相。</p>
-            <div class="references"><a href="https://github.com/zidage/alcedo_display_transform/blob/main/docs/design.md">变换设计</a> · <a href="https://github.com/zidage/alcedo_display_transform#results">渲染测试</a></div>
-          </div>
-        </article>
+        <h2 id="labs-heading">应用研究</h2>
+        <table aria-labelledby="labs-heading">
+          <thead>
+            <tr><th scope="col">项目（GitHub）</th><th scope="col">在 AltRaw 中的作用</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="https://github.com/zidage/alcedo-denoise-lab">Denoise Lab</a></th>
+              <td>为高感光度照片降噪，用微调后的 UtNet2 保留更多细节，减轻暗部偏紫。</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/zidage/alcedo-ai-mask-lab">AI Mask Lab</a></th>
+              <td>自动选取人物或天空，用本地模型勾出轮廓，方便单独调整合影中的每个人。</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/zidage/alcedo-film-lab">Film Lab</a></th>
+              <td>模拟胶片成像，用光谱数据计算曝光和冲印效果，呈现不同底片与相纸组合的色彩。</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/zidage/alcedo_display_transform">ALDRT</a></th>
+              <td>把记录场景光线的数据渲染成 SDR 或 HDR 屏幕上的最终画面，用色调曲线同时控制明暗和色彩浓淡，呈现类似胶片印放的平滑过渡。</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
       <a href="#contact">回到联系方式 ↑</a>
     </div>
